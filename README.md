@@ -14,9 +14,3 @@ css/style.css
 js/main.js
 assets/img/      product photos, logo and review screenshots
 ```
-
-## Run locally
-Keep the folders together, then open `index.html` in a browser. Opening a single file on its own will show broken images, because it needs `css/`, `js/` and `assets/` next to it.
-
-## Hosting
-GitHub Pages: Settings → Pages → Deploy from branch → `main` / `(root)`.
